@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Landing page de serviços de automação industrial e soluções elétricas.">
+  <title>TechControl | Automação Industrial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <header class="header" id="inicio">
+    <div class="container header-content">
+      <a href="#inicio" class="logo">Tech<span>Control</span></a>
+
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#contato" class="nav-button">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <span class="eyebrow">AUTOMAÇÃO • ELÉTRICA • TECNOLOGIA</span>
+          <h1>Soluções inteligentes para uma indústria mais eficiente</h1>
+          <p>
+            Integramos tecnologia, automação e engenharia para aumentar a
+            produtividade, a segurança e a confiabilidade dos processos industriais.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#servicos" class="button button-primary">Conheça os serviços</a>
+            <a href="#contato" class="button button-secondary">Fale conosco</a>
+          </div>
+
+          <div class="hero-highlights">
+            <div>
+              <strong>+50</strong>
+              <span>Projetos analisados</span>
+            </div>
+            <div>
+              <strong>24/7</strong>
+              <span>Foco em confiabilidade</span>
+            </div>
+            <div>
+              <strong>100%</strong>
+              <span>Soluções personalizadas</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="visual-card card-main">
+            <span class="status-dot"></span>
+            <p>Sistema em operação</p>
+            <strong>98,7%</strong>
+            <small>Disponibilidade</small>
+          </div>
+          <div class="visual-card card-small card-top">
+            <span>CLP</span>
+            <strong>ONLINE</strong>
+          </div>
+          <div class="visual-card card-small card-bottom">
+            <span>Processo</span>
+            <strong>ESTÁVEL</strong>
+          </div>
+          <div class="visual-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="sobre">
+      <div class="container about-grid">
+        <div>
+          <span class="section-label">SOBRE</span>
+          <h2>Tecnologia aplicada aos desafios reais da indústria</h2>
+        </div>
+        <div class="about-text">
+          <p>
+            A TechControl desenvolve soluções para sistemas elétricos, automação
+            industrial e monitoramento de processos, buscando sempre simplicidade,
+            confiabilidade e eficiência.
+          </p>
+          <p>
+            Cada projeto é pensado de acordo com a necessidade da operação, desde
+            pequenos painéis de controle até integrações de sistemas industriais.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="servicos">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-label">SERVIÇOS</span>
+          <h2>Como podemos ajudar</h2>
+          <p>Soluções voltadas para controle, supervisão e modernização industrial.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <span class="service-number">01</span>
+            <h3>Automação Industrial</h3>
+            <p>
+              Desenvolvimento de lógicas de controle, integração de CLPs, IHMs,
+              sensores e sistemas supervisórios.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-number">02</span>
+            <h3>Painéis Elétricos</h3>
+            <p>
+              Projeto e organização de painéis de comando e controle com foco em
+              segurança, manutenção e padronização.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-number">03</span>
+            <h3>Monitoramento</h3>
+            <p>
+              Soluções para coleta de dados, alarmes, registro de variáveis e
+              acompanhamento do desempenho de equipamentos.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-number">04</span>
+            <h3>Consultoria Técnica</h3>
+            <p>
+              Avaliação de sistemas existentes e propostas de melhorias para
+              confiabilidade, produtividade e segurança.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta section" id="contato">
+      <div class="container cta-box">
+        <div>
+          <span class="section-label">CONTATO</span>
+          <h2>Pronto para modernizar seu processo?</h2>
+          <p>Entre em contato e transforme uma necessidade técnica em uma solução prática.</p>
+        </div>
+        <a href="mailto:contato@techcontrol.com.br" class="button button-light">
+          Solicitar contato
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <a href="#inicio" class="logo">Tech<span>Control</span></a>
+      <p>© <span id="year"></span> TechControl. Projeto acadêmico.</p>
+    </div>
+  </footer>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
